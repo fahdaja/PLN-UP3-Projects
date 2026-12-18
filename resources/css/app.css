@@ -1,0 +1,73 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.ts';
+@source '../**/*.tsx';
+
+@theme {
+    /* Strict Blue & White Palette adapted from Stitch MRP Minimalist Dashboard UI */
+    --color-primary: #0B4F9E;
+    --color-on-primary: #FFFFFF;
+    --color-primary-hover: #093E7D;
+    --color-primary-container: #E8F1FC;
+    --color-on-primary-container: #083A75;
+
+    --color-secondary: #2B6CB0;
+    --color-on-secondary: #FFFFFF;
+    --color-secondary-container: #DCE9FA;
+    --color-on-secondary-container: #15437A;
+
+    --color-accent: #3B82F6;
+    --color-accent-soft: #BFDBFE;
+
+    --color-surface: #F4F8FD;
+    --color-surface-lowest: #FFFFFF;
+    --color-surface-low: #EDF3FB;
+    --color-surface-container: #E3ECF8;
+    --color-surface-high: #D6E4F5;
+
+    --color-on-surface: #0F1D30;
+    --color-on-surface-variant: #4A607A;
+    --color-outline: #7A93B0;
+    --color-outline-variant: #D0DDF0;
+
+    /* Status badges kept crisp & clean within cool blue-neutral harmony */
+    --color-status-ok-bg: #E8F1FC;
+    --color-status-ok-text: #0B4F9E;
+    --color-status-warn-bg: #EFF6FF;
+    --color-status-warn-text: #1D4ED8;
+    --color-status-alert-bg: #1E3A5F;
+    --color-status-alert-text: #FFFFFF;
+
+    /* Typography from Stitch MRP Design System */
+    --font-display: "Wix Madefor Display", ui-sans-serif, system-ui, sans-serif;
+    --font-headline: "Wix Madefor Display", ui-sans-serif, system-ui, sans-serif;
+    --font-title: "Wix Madefor Display", ui-sans-serif, system-ui, sans-serif;
+    --font-body: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+    --font-label: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: "Spline Sans Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+    body {
+        background-color: var(--color-surface);
+        color: var(--color-on-surface);
+        font-family: var(--font-body);
+    }
+
+    h1, h2, h3, h4 {
+        font-family: var(--font-headline);
+    }
+
+    ::selection {
+        background-color: #FEF08A;
+        color: #0F172A;
+    }
+
+    ::-moz-selection {
+        background-color: #FEF08A;
+        color: #0F172A;
+    }
+}

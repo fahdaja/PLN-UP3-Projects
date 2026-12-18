@@ -1,0 +1,9 @@
+{
+    "name": "PROMOTOR PLN — UP3 Banten Selatan",
+    "short_name": "PROMOTOR PLN",
+    "start_url": "/dashboard",
+    "display": "standalone",
+    "background_color": "#F4F8FD",
+    "theme_color": "#0B4F9E",
+    "description": "Sistem Monitoring Konstruksi, Material & Sweeping PT PLN (Persero) UP3 Banten Selatan"
+}
